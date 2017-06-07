@@ -12,7 +12,7 @@ make: *** [all] Error 2"
 
 I'm not really sure how to edit that Makefile (if commenting anything out would be effective??? or make it produce garbage).
 
-I also noticed in the ncurses/ccmake app that CUDA_SDK_ROOT_DIR has "CUDA_SDK_ROOT_DIR-NOTFOUND" as the option (if that matters?).
+I also noticed in the ncurses/ccmake app that CUDA_SDK_ROOT_DIR has "CUDA_SDK_ROOT_DIR-NOTFOUND" as the option (if that matters?).  I've also tried to compile this using "/usr/local/cuda" as the option here.
 
 *** Specs and software are as follows:  ***
 
