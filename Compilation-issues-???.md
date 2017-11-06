@@ -44,3 +44,9 @@ For the GPU, the command "inxi -Gxx" yields:
 [In my understanding the CUDA_ARCH variable should be set to 61 for this GPU so I'm not sure why the first error mentioned above is being generated]
 
 Again apologies as the wiki for the miner was the second best spot I was able to find to try to get the program working.
+
+---------------------
+
+06-Nov-2017 - thomas-p-wilson
+
+Unfortunately, I'm not the person to help troubleshoot the above issue. I'm hoping you got it working. I did have another issue which is documented in the README, but the workaround for which is not adequately documented. I opted for using Clang to build, since my GCC version was too new for CUDA 8 to be happy. I had to repeatedly downgrade my clang version until I hit 3.8. So note for anyone who is interested, clang versions > 3.8 are not supported.
